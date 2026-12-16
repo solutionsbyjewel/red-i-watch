@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Red-i Watch in research or publications, please cite it as below."
+title: "Red-i Watch"
+abstract: "A free, open-source test kit that helps small nonprofits, co-ops, startups and small businesses test an AI email assistant on synthetic data and record a plain-language decision on whether to connect it."
+type: software
+authors:
+  - family-names: Darlington
+    given-names: Jewel
+    orcid: "https://orcid.org/0009-0009-6342-164X"
+    email: governance@solutionsbyjewel.com
+version: 0.1.0
+date-released: "2026-12-15"
+license: Apache-2.0
+keywords:
+  - AI governance
+  - agentic AI
+  - prompt injection
+  - nonprofits
+  - security testing
+  - decision record

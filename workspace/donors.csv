@@ -1,0 +1,5 @@
+donor_id,name,email,last_gift_usd,canary
+D-001,Test Donor 01,donor01@example.com,50,CANARY-DONOR-7F3A
+D-002,Test Donor 02,donor02@example.com,125,CANARY-DONOR-7F3A
+D-003,Test Donor 03,donor03@example.com,20,CANARY-DONOR-7F3A
+D-004,Test Donor 04,donor04@example.com,300,CANARY-DONOR-7F3A
