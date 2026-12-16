@@ -46,6 +46,10 @@ python -m afternoon_check check --log my-actions.csv --org "Your organization" -
 python -m unittest discover -s tests
 ```
 
+## Join the early pilot
+
+Small organizations anywhere in the world can run the Afternoon Check as a pilot and help shape version 1.0. Joining is free. See [PILOT.md](PILOT.md) or email rediwatch@solutionsbyjewel.com.
+
 ## Roadmap
 
 See [ROADMAP.md](ROADMAP.md). Planned work includes the daily live Change Watch, community clinics in Atlanta and online through Jitsi Meet, and translations into Spanish, French, Portuguese, Arabic, Hindi, Mandarin (Simplified) and Japanese.
